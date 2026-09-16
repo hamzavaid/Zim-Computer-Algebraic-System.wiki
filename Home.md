@@ -1,4 +1,6 @@
-# Zim 2.0 Computer Algebraic System
+# Description
+
+**Zim 2.0 Computer Algebraic System**
 
 **Zim** is an exact symbolic mathematics engine written in TypeScript. It parses mathematical expressions into a structured abstract syntax tree, performs deterministic symbolic simplification, solves several classes of equations and systems, and exposes the same mathematics engine through a programmatic API, command-line interface, and local graphical interface.
 
